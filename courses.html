@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Library Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">🎓</span>
+        <span>Library Management System</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html" class="active">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Our Courses</h1>
+    <p>Browse all courses offered by the department.</p>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <section class="section">
+    <div class="container">
+      <div class="search-bar">
+        <input
+          type="text"
+          id="courseSearch"
+          placeholder="Search courses by name or code..."
+          aria-label="Search courses"
+        />
+        <div class="filter-buttons" role="group" aria-label="Filter by year">
+          <button class="filter-btn active" data-year="all">All</button>
+          <button class="filter-btn" data-year="1">Year 1</button>
+          <button class="filter-btn" data-year="2">Year 2</button>
+          <button class="filter-btn" data-year="3">Year 3</button>
+          <button class="filter-btn" data-year="4">Year 4</button>
+        </div>
+      </div>
+
+      <!-- COURSE GRID -->
+      <div class="course-grid" id="courseGrid">
+
+        <article class="course-card" data-year="1">
+          <div class="course-header yr1">Year 1</div>
+          <div class="course-body">
+            <h3>IS 1011 — Introduction to Information Systems</h3>
+            <p>Foundations of information systems, data, and their role in organizations.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="1">
+          <div class="course-header yr1">Year 1</div>
+          <div class="course-body">
+            <h3>IS 1012 — Computer Fundamentals</h3>
+            <p>Hardware, software, operating systems, and basic programming logic.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="1">
+          <div class="course-header yr1">Year 1</div>
+          <div class="course-body">
+            <h3>IS 1021 — Internet and Web Programming I</h3>
+            <p>HTML structure, CSS styling, and JavaScript interactivity for the web.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="2">
+          <div class="course-header yr2">Year 2</div>
+          <div class="course-body">
+            <h3>IS 2013 — Database Management Systems</h3>
+            <p>Relational databases, SQL, normalization, and database design principles.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="2">
+          <div class="course-header yr2">Year 2</div>
+          <div class="course-body">
+            <h3>IS 2014 — Object-Oriented Programming</h3>
+            <p>Classes, objects, inheritance, polymorphism using Java or C#.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="2">
+          <div class="course-header yr2">Year 2</div>
+          <div class="course-body">
+            <h3>IS 2019 — Internet and Web Programming II</h3>
+            <p>Server-side scripting, REST APIs, frameworks, and full-stack development.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="3">
+          <div class="course-header yr3">Year 3</div>
+          <div class="course-body">
+            <h3>IS 3015 — Software Engineering</h3>
+            <p>SDLC, agile methodologies, requirements analysis, and project management.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="3">
+          <div class="course-header yr3">Year 3</div>
+          <div class="course-body">
+            <h3>IS 3022 — Network Administration</h3>
+            <p>Network protocols, configuration, security, and troubleshooting.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="4">
+          <div class="course-header yr4">Year 4</div>
+          <div class="course-body">
+            <h3>IS 4031 — Capstone Project</h3>
+            <p>A supervised group project applying all major IS competencies to a real problem.</p>
+            <span class="credits">6 Credits</span>
+          </div>
+        </article>
+
+        <article class="course-card" data-year="4">
+          <div class="course-header yr4">Year 4</div>
+          <div class="course-body">
+            <h3>IS 4025 — Cybersecurity Fundamentals</h3>
+            <p>Threats, encryption, secure coding, penetration testing, and policy.</p>
+            <span class="credits">3 Credits</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results hidden" id="noResults">No courses match your search.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Library Management System. All rights reserved.</p>
+      <p>College of Computing &bull; Addis Ababa, Ethiopia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

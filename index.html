@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">🎓</span>
+        <span>Library Management System</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to the<br><span>Library Management System</span></h1>
+      <p>Your central hub for browsing, borrowing, and managing library resources with ease.</p>
+      <a href="courses.html" class="btn-primary">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about">
+    <div class="container">
+      <h2 class="section-title">About Our Library</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <span class="card-icon">📚</span>
+          <h3>Vast Collection</h3>
+          <p>Access thousands of books, journals, and digital resources across all subject areas and academic levels.</p>
+        </div>
+        <div class="about-card">
+          <span class="card-icon">🔍</span>
+          <h3>Easy Search</h3>
+          <p>Find any book or resource instantly using our smart catalog with filters by title, author, and category.</p>
+        </div>
+        <div class="about-card">
+          <span class="card-icon">🕐</span>
+          <h3>Quick Borrowing</h3>
+          <p>Borrow and return books with a simple process. Track due dates and renew loans from anywhere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNOUNCEMENTS -->
+  <section class="section announcements">
+    <div class="container">
+      <h2 class="section-title">Announcements</h2>
+      <div class="announce-list" id="announceList">
+        <div class="announce-item">
+          <span class="announce-date">Dec 10, 2026</span>
+          <p>Final project demonstrations will be held in Lab 3. Attendance is mandatory for all groups.</p>
+        </div>
+        <div class="announce-item">
+          <span class="announce-date">Dec 5, 2026</span>
+          <p>Registration for second semester opens on December 15. Contact your advisor before registering.</p>
+        </div>
+        <div class="announce-item">
+          <span class="announce-date">Nov 28, 2026</span>
+          <p>Guest lecture on Cloud Computing by Dr. Mekonnen — Friday 2:00 PM, Auditorium Hall B.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section stats-section">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <span class="stat-number" data-target="12000">0</span>
+        <span class="stat-label">Books Available</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="3500">0</span>
+        <span class="stat-label">Registered Members</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="850">0</span>
+        <span class="stat-label">Books Borrowed Monthly</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="98">0</span>
+        <span class="stat-label">% Member Satisfaction</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Library Management System. All rights reserved.</p>
+      <p>College of Computing &bull; Addis Ababa, Ethiopia</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
